@@ -1,38 +1,6 @@
-# 2026-12-01T19:27:54Z
+# 2026-12-01T22:37:06Z
 
 ## quorix-server
-Dec 01 16:10:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:10:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:11:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:11:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:13:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:13:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:15:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:15:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:17:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:17:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:18:52 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:18:52 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:19:53 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:19:53 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:22:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:22:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:24:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:24:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:26:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:26:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:28:28 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:28:28 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:30:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:30:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:32:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:32:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 16:34:45 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 16:34:46 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 18:02:47 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 18:02:47 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 18:04:49 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 18:04:49 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 18:07:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 18:07:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 18:09:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +89,38 @@ Dec 01 19:24:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 19:24:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 19:26:46 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 19:26:46 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 19:28:46 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 19:28:46 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:53 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:54 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:56 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 22:36:56 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
@@ -257,8 +257,6 @@ Nov 22 13:25:12 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderb
 Nov 22 13:25:13 vertex-vnic waitress-serve[73891]: INFO:waitress:Serving on http://x.x.x.x:8080
 
 ## caddy
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0299704,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//localhost:2019","//[::1]:2019","//x.x.x.x:2019"]}
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0301764,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.030202,"logger":"http.auto_https","msg":"enabling automatic HTTP->HTTPS redirects","server_name":"srv0"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0306606,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.030836,"msg":"failed to sufficiently increase receive buffer size (was: 224 kiB, wanted: 7168 kiB, got: 448 kiB). See https://github.[secret] for details."}
@@ -377,3 +375,5 @@ Dec 01 12:37:07 vertex-vnic caddy[1917]: {"level":"info","ts":1796128627.2643824
 Dec 01 12:37:07 vertex-vnic caddy[1917]: {"level":"info","ts":1796128627.2653918,"logger":"tls","msg":"finished cleaning storage units"}
 Dec 01 15:23:39 vertex-vnic caddy[1917]: {"level":"info","ts":1796138619.0038676,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1797059331,"recheck_after":1796163151.0038443,"explanation_url":""}
 Dec 01 15:23:39 vertex-vnic caddy[1917]: {"level":"info","ts":1796138619.0084531,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796163151.0038443,"explanation_url":""}
+Dec 01 22:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796164623.6883385,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796970982,"recheck_after":1796188794.6883078,"explanation_url":""}
+Dec 01 22:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796164623.7838128,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796188794.6883078,"explanation_url":""}
