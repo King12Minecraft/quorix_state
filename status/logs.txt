@@ -1,20 +1,6 @@
-# 2026-12-01T10:45:56Z
+# 2026-12-01T12:37:13Z
 
 ## quorix-server
-Dec 01 08:35:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:35:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:36:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:36:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:38:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:38:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:40:38 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:40:38 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:41:20 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:41:20 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:41:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:41:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:41:22 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:41:22 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 08:42:36 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 08:42:37 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 08:43:36 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +107,20 @@ Dec 01 10:44:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 10:44:57 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 10:45:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 10:45:55 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:00 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 12:37:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
@@ -257,8 +257,6 @@ Nov 22 13:25:12 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderb
 Nov 22 13:25:13 vertex-vnic waitress-serve[73891]: INFO:waitress:Serving on http://x.x.x.x:8080
 
 ## caddy
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0162246,"msg":"maxprocs: Leaving GOMAXPROCS=2: CPU quota undefined"}
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0162501,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":892661760,"previous":9223372036854775807}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.016258,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0162642,"msg":"adapted config to JSON","adapter":"caddyfile"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0299704,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//localhost:2019","//[::1]:2019","//x.x.x.x:2019"]}
@@ -377,3 +375,5 @@ Dec 01 04:45:26 vertex-vnic caddy[1917]: {"level":"info","ts":1796100326.2588782
 Dec 01 04:45:26 vertex-vnic caddy[1917]: {"level":"info","ts":1796100326.2749748,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796120349.2588549,"explanation_url":""}
 Dec 01 10:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796120618.9813151,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796997843,"recheck_after":1796138287.9812872,"explanation_url":""}
 Dec 01 10:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796120618.9884214,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796138287.9812872,"explanation_url":""}
+Dec 01 12:37:07 vertex-vnic caddy[1917]: {"level":"info","ts":1796128627.2643824,"logger":"tls","msg":"storage cleaning happened too recently; skipping for now","storage":"FileStorage:/var/lib/caddy/.local/share/caddy","instance":"[secret]","try_again":1796215027.2643766,"try_again_in":86399.999999208}
+Dec 01 12:37:07 vertex-vnic caddy[1917]: {"level":"info","ts":1796128627.2653918,"logger":"tls","msg":"finished cleaning storage units"}
