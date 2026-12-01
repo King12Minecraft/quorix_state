@@ -1,10 +1,6 @@
-# 2026-12-01T10:22:28Z
+# 2026-12-01T10:24:37Z
 
 ## quorix-server
-Dec 01 08:08:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:08:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 01 08:10:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 01 08:10:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 08:12:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 08:12:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 08:14:55 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +117,10 @@ Dec 01 10:19:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 10:19:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 01 10:21:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 01 10:21:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 10:22:32 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 10:22:32 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 01 10:23:39 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 01 10:23:39 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
@@ -257,8 +257,6 @@ Nov 22 13:25:12 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderb
 Nov 22 13:25:13 vertex-vnic waitress-serve[73891]: INFO:waitress:Serving on http://x.x.x.x:8080
 
 ## caddy
-Nov 20 11:43:37 vertex-vnic caddy[1917]: JOURNAL_STREAM=9:12037
-Nov 20 11:43:37 vertex-vnic caddy[1917]: SYSTEMD_EXEC_PID=1917
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0162246,"msg":"maxprocs: Leaving GOMAXPROCS=2: CPU quota undefined"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0162501,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":892661760,"previous":9223372036854775807}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.016258,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
@@ -377,3 +375,5 @@ Nov 30 22:33:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796078018.955287,
 Nov 30 22:33:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796078018.960297,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796097863.9552608,"explanation_url":""}
 Dec 01 04:45:26 vertex-vnic caddy[1917]: {"level":"info","ts":1796100326.2588782,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1797004357,"recheck_after":1796120349.2588549,"explanation_url":""}
 Dec 01 04:45:26 vertex-vnic caddy[1917]: {"level":"info","ts":1796100326.2749748,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796120349.2588549,"explanation_url":""}
+Dec 01 10:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796120618.9813151,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796997843,"recheck_after":1796138287.9812872,"explanation_url":""}
+Dec 01 10:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796120618.9884214,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796138287.9812872,"explanation_url":""}
