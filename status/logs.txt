@@ -1,10 +1,6 @@
-# 2026-12-02T11:31:47Z
+# 2026-12-02T11:33:57Z
 
 ## quorix-server
-Dec 02 06:43:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 02 06:43:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 02 06:46:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 02 06:46:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 02 06:48:05 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 02 06:48:05 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 02 06:50:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +117,10 @@ Dec 02 11:29:42 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 02 11:29:42 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 02 11:30:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 02 11:30:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 02 11:32:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 02 11:32:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 02 11:33:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 02 11:33:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
@@ -257,8 +257,6 @@ Nov 22 13:25:12 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderb
 Nov 22 13:25:13 vertex-vnic waitress-serve[73891]: INFO:waitress:Serving on http://x.x.x.x:8080
 
 ## caddy
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.030836,"msg":"failed to sufficiently increase receive buffer size (was: 224 kiB, wanted: 7168 kiB, got: 448 kiB). See https://github.[secret] for details."}
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.0313103,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x354f40778f80"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.1059937,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"warn","ts":1795175018.1061552,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
 Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"warn","ts":1795175018.1061656,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
@@ -377,3 +375,5 @@ Dec 01 22:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796164623.6883385
 Dec 01 22:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796164623.7838128,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796188794.6883078,"explanation_url":""}
 Dec 02 05:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796189018.9602544,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1797031552,"recheck_after":1796211086.9602215,"explanation_url":""}
 Dec 02 05:23:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796189018.9706893,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796211086.9602215,"explanation_url":""}
+Dec 02 11:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1796211219.2390099,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1797006094,"recheck_after":1796230061.2387593,"explanation_url":""}
+Dec 02 11:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1796211219.2449417,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796230061.2387593,"explanation_url":""}
