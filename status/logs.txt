@@ -1,8 +1,6 @@
-# 2026-12-03T11:43:26Z
+# 2026-12-03T11:45:37Z
 
 ## quorix-server
-Dec 03 07:55:03 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 03 07:55:03 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 03 07:55:25 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 03 07:55:25 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 03 07:55:38 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +119,8 @@ Dec 03 11:40:04 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 03 11:40:04 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 03 11:42:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 03 11:42:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 03 11:44:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 03 11:44:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
@@ -257,8 +257,6 @@ Nov 22 13:25:12 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderb
 Nov 22 13:25:13 vertex-vnic waitress-serve[73891]: INFO:waitress:Serving on http://x.x.x.x:8080
 
 ## caddy
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.2021258,"logger":"tls","msg":"storage cleaning happened too recently; skipping for now","storage":"FileStorage:/var/lib/caddy/.local/share/caddy","instance":"[secret]","try_again":1795261418.202123,"try_again_in":86399.999999376}
-Nov 20 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1795175018.202232,"logger":"tls","msg":"finished cleaning storage units"}
 Nov 20 16:46:01 vertex-vnic caddy[1917]: {"level":"info","ts":1795193161.8621273,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796988009,"recheck_after":1795217459.8620696,"explanation_url":""}
 Nov 20 16:46:01 vertex-vnic caddy[1917]: {"level":"info","ts":1795193161.8718,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1795217459.8620696,"explanation_url":""}
 Nov 20 23:37:33 vertex-vnic caddy[1917]: {"level":"info","ts":1795217853.8637867,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796924561,"recheck_after":1795242505.8636093,"explanation_url":""}
@@ -377,3 +375,5 @@ Dec 03 02:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796265423.0609455
 Dec 03 02:37:03 vertex-vnic caddy[1917]: {"level":"info","ts":1796265423.0699108,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796284475.0607069,"explanation_url":""}
 Dec 03 08:03:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796285018.9762998,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796930416,"recheck_after":1796304937.9762692,"explanation_url":""}
 Dec 03 08:03:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796285018.9811056,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796304937.9762692,"explanation_url":""}
+Dec 03 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796298218.119566,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/var/lib/caddy/.local/share/caddy"}
+Dec 03 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796298218.127511,"logger":"tls","msg":"finished cleaning storage units"}
