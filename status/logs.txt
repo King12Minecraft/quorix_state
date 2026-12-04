@@ -1,8 +1,6 @@
-# 2026-12-04T22:28:17Z
+# 2026-12-04T22:30:27Z
 
 ## quorix-server
-Dec 04 20:34:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 04 20:34:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 04 20:37:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 04 20:37:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 04 20:39:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,11 +119,10 @@ Dec 04 22:24:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 04 22:24:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 04 22:27:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 04 22:27:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 04 22:29:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 04 22:29:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
-Nov 13 02:11:22 vertex-vnic systemd[1]: quorix-web.service: Consumed 3min 49.676s CPU time.
-Nov 13 02:11:22 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 13 02:11:23 vertex-vnic waitress-serve[37177]: INFO:waitress:Serving on http://x.x.x.x:8080
 Nov 13 11:06:33 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
 Nov 13 11:06:33 vertex-vnic systemd[1]: quorix-web.service: Deactivated successfully.
 Nov 13 11:06:33 vertex-vnic systemd[1]: Stopped Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
