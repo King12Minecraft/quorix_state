@@ -1,10 +1,6 @@
-# 2026-12-07T14:54:40Z
+# 2026-12-07T14:56:47Z
 
 ## quorix-server
-Dec 07 12:56:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 07 12:56:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 07 12:59:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 07 12:59:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 07 13:01:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 07 13:01:02 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 07 13:03:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +117,10 @@ Dec 07 14:51:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 07 14:51:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 07 14:53:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 07 14:53:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 07 14:54:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 07 14:54:42 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 07 14:55:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 07 14:55:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 15 10:34:20 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
