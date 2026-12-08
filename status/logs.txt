@@ -1,8 +1,6 @@
-# 2026-12-08T04:12:47Z
+# 2026-12-08T04:14:57Z
 
 ## quorix-server
-Dec 08 02:54:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 08 02:54:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 08 02:56:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 08 02:56:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 08 02:58:45 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,40 +119,10 @@ Dec 08 04:09:23 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 08 04:09:23 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 08 04:11:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 08 04:11:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 08 04:13:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 08 04:13:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
-Nov 15 10:34:20 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 10:34:33 vertex-vnic waitress-serve[1944]: INFO:waitress:Serving on http://x.x.x.x:8080
-Nov 15 10:37:00 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
-Nov 15 10:37:00 vertex-vnic systemd[1]: quorix-web.service: Deactivated successfully.
-Nov 15 10:37:00 vertex-vnic systemd[1]: Stopped Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 10:37:00 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 10:37:01 vertex-vnic waitress-serve[2262]: INFO:waitress:Serving on http://x.x.x.x:8080
--- Boot [secret] --
-Nov 15 11:53:27 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 11:53:43 vertex-vnic waitress-serve[1941]: INFO:waitress:Serving on http://x.x.x.x:8080
-Nov 15 11:56:19 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
-Nov 15 11:56:19 vertex-vnic systemd[1]: quorix-web.service: Deactivated successfully.
-Nov 15 11:56:19 vertex-vnic systemd[1]: Stopped Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 11:56:19 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 11:56:20 vertex-vnic waitress-serve[2266]: INFO:waitress:Serving on http://x.x.x.x:8080
-Nov 15 12:28:16 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
-Nov 15 12:28:16 vertex-vnic systemd[1]: quorix-web.service: Deactivated successfully.
-Nov 15 12:28:16 vertex-vnic systemd[1]: Stopped Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 12:28:16 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 12:28:17 vertex-vnic waitress-serve[4157]: INFO:waitress:Serving on http://x.x.x.x:8080
-Nov 15 12:38:53 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
-Nov 15 12:38:53 vertex-vnic systemd[1]: quorix-web.service: Deactivated successfully.
-Nov 15 12:38:53 vertex-vnic systemd[1]: Stopped Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 12:38:53 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 12:38:54 vertex-vnic waitress-serve[4800]: INFO:waitress:Serving on http://x.x.x.x:8080
--- Boot [secret] --
-Nov 15 16:38:07 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 15 16:38:21 vertex-vnic waitress-serve[1937]: INFO:waitress:Serving on http://x.x.x.x:8080
--- Boot [secret] --
-Nov 16 01:36:51 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 16 01:37:06 vertex-vnic waitress-serve[1945]: INFO:waitress:Serving on http://x.x.x.x:8080
--- Boot [secret] --
 Nov 16 10:07:34 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
 Nov 16 10:07:48 vertex-vnic waitress-serve[1940]: INFO:waitress:Serving on http://x.x.x.x:8080
 Nov 17 01:45:34 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
