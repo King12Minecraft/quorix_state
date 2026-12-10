@@ -1,12 +1,6 @@
-# 2026-12-10T06:34:17Z
+# 2026-12-10T06:36:27Z
 
 ## quorix-server
-Dec 10 05:17:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 10 05:17:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 10 05:20:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 10 05:20:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 10 05:22:08 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 10 05:22:08 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 10 05:24:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 10 05:24:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 10 05:26:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +115,12 @@ Dec 10 06:33:26 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 10 06:33:26 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 10 06:33:38 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 10 06:33:38 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 10 06:35:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 10 06:35:02 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 10 06:35:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 10 06:35:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 10 06:35:57 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 10 06:35:57 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 Nov 19 10:02:41 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
