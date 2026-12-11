@@ -1,8 +1,6 @@
-# 2026-12-11T05:57:16Z
+# 2026-12-11T05:59:16Z
 
 ## quorix-server
-Dec 11 04:30:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 11 04:30:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 11 04:32:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 11 04:32:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 11 04:34:10 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,11 +119,10 @@ Dec 11 05:55:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 11 05:55:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 11 05:56:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 11 05:56:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 11 05:58:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 11 05:58:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
-Nov 19 10:02:41 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
-Nov 19 10:02:54 vertex-vnic waitress-serve[1940]: INFO:waitress:Serving on http://x.x.x.x:8080
--- Boot [secret] --
 Nov 20 11:43:32 vertex-vnic systemd[1]: Started Quorix website (sign-in, leaderboards, live stats, Dominion map, voting).
 Nov 20 11:43:48 vertex-vnic waitress-serve[1943]: INFO:waitress:Serving on http://x.x.x.x:8080
 Nov 22 13:25:12 vertex-vnic systemd[1]: Stopping Quorix website (sign-in, leaderboards, live stats, Dominion map, voting)...
