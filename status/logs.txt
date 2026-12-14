@@ -1,8 +1,6 @@
-# 2026-12-14T22:51:57Z
+# 2026-12-14T22:53:57Z
 
 ## quorix-server
-Dec 14 21:22:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 14 21:22:52 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 14 21:24:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 14 21:24:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 14 21:25:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,13 +119,13 @@ Dec 14 22:50:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 14 22:50:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 14 22:51:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 14 22:51:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 14 22:52:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 14 22:52:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 -- No entries --
 
 ## caddy
-Dec 05 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796471018.121027,"logger":"tls","msg":"finished cleaning storage units"}
-Dec 05 16:53:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796489618.8663826,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1797001175,"recheck_after":1796508095.8663714,"explanation_url":""}
 Dec 05 16:53:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796489618.8718524,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796508095.8663714,"explanation_url":""}
 Dec 05 22:03:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796508218.9204447,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1796910059,"window_end":1797065509,"selected_time":1796984066,"recheck_after":1796526104.9203994,"explanation_url":""}
 Dec 05 22:03:38 vertex-vnic caddy[1917]: {"level":"info","ts":1796508218.9245768,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BXUEI-2ZknIImAcd5VUU9P-p","cert_expiry":1799578614,"selected_time":1797014739,"next_update":1796526104.9203994,"explanation_url":""}
@@ -246,3 +244,5 @@ Dec 14 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797248618.1259325
 Dec 14 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797248618.1262453,"logger":"tls","msg":"finished cleaning storage units"}
 Dec 14 17:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1797269619.1424222,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1802090956,"window_end":1802246406,"selected_time":1802144475,"recheck_after":1797288297.142395,"explanation_url":""}
 Dec 14 17:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1797269619.1520271,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BVWLgfdCluVr6lU15GiengU9","cert_expiry":1804759511,"selected_time":1802177279,"next_update":1797288297.142395,"explanation_url":""}
+Dec 14 22:53:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797288818.9080062,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1802090956,"window_end":1802246406,"selected_time":1802239345,"recheck_after":1797306490.9079785,"explanation_url":""}
+Dec 14 22:53:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797288818.9121804,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BVWLgfdCluVr6lU15GiengU9","cert_expiry":1804759511,"selected_time":1802177279,"next_update":1797306490.9079785,"explanation_url":""}
