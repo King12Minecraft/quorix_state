@@ -1,6 +1,6 @@
 deployed: 2742b208b2ec54cc3b1fc7d38d908331f9433eae
-uptime: up 4 weeks, 4 days, 6 hours, 45 minutes
-/dev/mapper/ocivolume-root   30G   11G   19G  36% /
-Mem:             945         456          63           0         584         489
+uptime: up 4 weeks, 4 days, 6 hours, 47 minutes
+/dev/mapper/ocivolume-root   30G   11G   20G  36% /
+Mem:             945         647          60           0         388         298
 active active active
 openjdk version "17.0.20.1" 2026-08-18 LTS
