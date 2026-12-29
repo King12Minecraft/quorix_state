@@ -1,8 +1,6 @@
-# 2026-12-29T11:42:38Z
+# 2026-12-29T11:44:48Z
 
 ## quorix-server
-Dec 29 09:40:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 29 09:40:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 29 09:42:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 29 09:42:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 29 09:44:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,13 +119,13 @@ Dec 29 11:39:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 29 11:39:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 29 11:41:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 29 11:41:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 29 11:43:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 29 11:43:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 -- No entries --
 
 ## caddy
-Dec 17 09:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1797500019.261372,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1802090956,"window_end":1802246406,"selected_time":1802226052,"recheck_after":1797517705.2613246,"explanation_url":""}
-Dec 17 09:33:39 vertex-vnic caddy[1917]: {"level":"info","ts":1797500019.2711227,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BVWLgfdCluVr6lU15GiengU9","cert_expiry":1804759511,"selected_time":1802177279,"next_update":1797517705.2613246,"explanation_url":""}
 Dec 17 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797507818.11319,"logger":"tls","msg":"storage cleaning happened too recently; skipping for now","storage":"FileStorage:/var/lib/caddy/.local/share/caddy","instance":"[secret]","try_again":1797594218.113187,"try_again_in":86399.999999459}
 Dec 17 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797507818.11346,"logger":"tls","msg":"finished cleaning storage units"}
 Dec 17 14:33:38 vertex-vnic caddy[1917]: {"level":"info","ts":1797518018.9600658,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1802090956,"window_end":1802246406,"selected_time":1802125788,"recheck_after":1797537616.9600284,"explanation_url":""}
@@ -246,3 +244,5 @@ Dec 29 01:23:39 vertex-vnic caddy[1917]: {"level":"info","ts":1798507419.124985,
 Dec 29 01:23:39 vertex-vnic caddy[1917]: {"level":"info","ts":1798507419.1376467,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BVWLgfdCluVr6lU15GiengU9","cert_expiry":1804759511,"selected_time":1802177279,"next_update":1798529565.1249425,"explanation_url":""}
 Dec 29 07:33:40 vertex-vnic caddy[1917]: {"level":"info","ts":1798529620.1331055,"logger":"http.acme_client","msg":"got renewal info","names":["140-245-254-251.sslip.io"],"window_start":1802090956,"window_end":1802246406,"selected_time":1802204567,"recheck_after":1798549248.1330695,"explanation_url":""}
 Dec 29 07:33:40 vertex-vnic caddy[1917]: {"level":"info","ts":1798529620.1444535,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["140-245-254-251.sslip.io"],"cert_hash":"[secret]","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BVWLgfdCluVr6lU15GiengU9","cert_expiry":1804759511,"selected_time":1802177279,"next_update":1798549248.1330695,"explanation_url":""}
+Dec 29 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1798544618.121503,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/var/lib/caddy/.local/share/caddy"}
+Dec 29 11:43:38 vertex-vnic caddy[1917]: {"level":"info","ts":1798544618.1274405,"logger":"tls","msg":"finished cleaning storage units"}
