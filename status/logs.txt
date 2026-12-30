@@ -1,13 +1,6 @@
-# 2026-12-30T17:15:54Z
+# 2026-12-30T17:18:08Z
 
 ## quorix-server
-Dec 30 15:56:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 30 15:56:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 30 15:57:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 30 15:57:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 30 15:58:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 30 15:58:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 30 15:59:27 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 30 15:59:27 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 30 16:00:29 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 30 16:00:29 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
@@ -121,6 +114,13 @@ Dec 30 17:14:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 30 17:14:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 30 17:15:52 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 30 17:15:52 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 30 17:17:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 30 17:17:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 30 17:17:25 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 30 17:17:25 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 30 17:17:26 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 30 17:17:26 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 30 17:17:36 vertex-vnic java[1942]: Backup written: quorix-backup-20261230-171735.zip
 
 ## quorix-web
 -- No entries --
