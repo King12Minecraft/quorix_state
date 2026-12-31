@@ -1,12 +1,6 @@
-# 2026-12-31T04:49:08Z
+# 2026-12-31T04:51:18Z
 
 ## quorix-server
-Dec 31 04:13:31 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 31 04:13:31 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 31 04:15:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 31 04:15:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
-Dec 31 04:17:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Dec 31 04:17:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 31 04:20:01 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 31 04:20:01 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 31 04:22:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +115,12 @@ Dec 31 04:47:02 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 31 04:47:02 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Dec 31 04:48:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Dec 31 04:48:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 31 04:49:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 31 04:49:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Dec 31 04:49:49 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 31 04:50:14 vertex-vnic java[1942]: Client timed out (no traffic for 25s): /x.x.x.x
+Dec 31 04:50:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Dec 31 04:50:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 -- No entries --
