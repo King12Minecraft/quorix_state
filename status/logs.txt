@@ -1,8 +1,6 @@
-# 2027-01-01T23:03:48Z
+# 2027-01-01T23:05:58Z
 
 ## quorix-server
-Jan 01 21:15:11 vertex-vnic java[1942]: Client connected: /x.x.x.x
-Jan 01 21:15:11 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Jan 01 21:17:21 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Jan 01 21:17:21 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Jan 01 21:19:24 vertex-vnic java[1942]: Client connected: /x.x.x.x
@@ -121,6 +119,8 @@ Jan 01 23:00:27 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Jan 01 23:00:27 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 Jan 01 23:02:41 vertex-vnic java[1942]: Client connected: /x.x.x.x
 Jan 01 23:02:41 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
+Jan 01 23:04:51 vertex-vnic java[1942]: Client connected: /x.x.x.x
+Jan 01 23:04:51 vertex-vnic java[1942]: Client disconnected: /x.x.x.x
 
 ## quorix-web
 -- No entries --
